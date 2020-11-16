@@ -12,6 +12,8 @@
 * Liste mit Freunden- 
 * Punkte PX(wie viel man gesprochen hat)
 
-## Sprachen - Englisch, Deutsch, Spanisch, Japanisch, Koreanisch, Französisch
+## Sprachen - 
+* Englisch, Deutsch, Spanisch, Japanisch, Koreanisch, Französisch
 
-## Gesprächsraum- Wählen- Aufteilen nach Interesse, Alter, Status, Niveau, Zufällig()
+## Gesprächsraum- Wählen-> 
+* Aufteilen nach Interesse, Alter, Status, Niveau, Zufällig()
