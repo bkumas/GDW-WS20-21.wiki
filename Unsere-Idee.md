@@ -1,19 +1,19 @@
 # Eine Webseite, wo man Sprechen üben kann.
 
-## Anmelden- 
+## Anmelden-> 
 * username, 
 * password, 
-* welche sprachen man spricht + Niveau dazu, 
+* Welche Sprachen man spricht + Niveau dazu, 
 * Interessen- 
-* Alter- 
-* Status(Student, Arbeitet...)
+* Alter 
+* Status(Schüler, Student, Erwachsener...)
 * Profilfoto(man muss sich selber nicht zeigen)- 
-* Online/Offline- 
-* Liste mit Freunden- 
+* Online/Offline 
+* Liste mit Freunden 
 * Punkte PX(wie viel man gesprochen hat)
 
-## Sprachen - 
-* Englisch, Deutsch, Spanisch, Japanisch, Koreanisch, Französisch
+## Sprachen-> 
+* Englisch, Deutsch, Spanisch, Französisch, Japanisch und Koreanisch 
 
-## Gesprächsraum- Wählen-> 
+## Gesprächsraum-Wählen-> 
 * Aufteilen nach Interesse, Alter, Status, Niveau, Zufällig()
