@@ -1,0 +1,1 @@
+![foto](C:\Users\Achelia\Desktop\tabelle_gdw.png)
