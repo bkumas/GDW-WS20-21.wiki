@@ -1,1 +1,1 @@
-![foto](https://github.com/tabelle_gdw.png)
+![foto](https://github.com/bkumas/GDW-WS20-21/blob/main/tabelle_gdw.png)
