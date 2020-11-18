@@ -1,1 +1,1 @@
-![foto](C:\Users\Achelia\Desktop\tabelle_gdw.png)
+!(https://github.com/tabelle_gdw.png)
