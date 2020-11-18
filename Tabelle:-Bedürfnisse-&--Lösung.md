@@ -1,1 +1,1 @@
-![tabelle](https://github.com/tabelle_gdw.png)
+![foto](https://github.com/tabelle_gdw.png)
