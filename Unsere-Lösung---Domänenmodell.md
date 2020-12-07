@@ -1,5 +1,6 @@
 ## Was das System bietet:
-* Profil erstellen - username, password, alter, Liste mit interessen
+* Profil erstellen - username, password, alter, Liste mit 10 Interessen(wählbar von einer anderen Liste)
+* Ein Profil - Liste mit Liked Users und Liste mit Disliked Users
 * In einem Gesprächsraum mit einem Gesprächspartner ein (bestimmtes) Thema aussuchen und an der/einer Mission teilnehmen.
 * Funktionalität eines Gesprächsraums:
   * Mission stellen - Thema mit 3 Wörtern 
