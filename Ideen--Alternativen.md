@@ -13,3 +13,4 @@ Man kann eigen Profil erstellen und die folgenden Informationen über sich selbs
 - Mehrere Sprachen üben können, nicht nur Englisch
 
 - Die Gesprächspartner  verfügen über viele Tools, die sie während des Gesprächs nutzen können.
+![](https://github.com/bkumas/GDW-WS20-21/blob/main/photos/Ideen-Alternativen-Tabelle.png)
