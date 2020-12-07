@@ -7,7 +7,6 @@
 
 4. Ein Mädchen, kann sich Englischkurse nicht leisten, aber trotzdem hat sie den Willen die Sprache zu lernen. Sie versucht alles aus dem Internet zu lernen und schafft das schon, aber will wissen, ob sie auf dem richtigen Weg ist und ob sie schon sich mit den Anderen auf Englisch verstehen kann. 
 
-***
 
 ## Zusammenfassend löst unser System 4 Grundprobleme: 
 
