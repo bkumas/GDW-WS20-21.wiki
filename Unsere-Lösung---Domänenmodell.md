@@ -1,7 +1,7 @@
 ## Was das System bietet:
-* Profil erstellen - username, password, alter, Liste mit 10 Interessen(wählbar von einer anderen Liste)
-* Ein Profil - Liste mit Liked Users und Liste mit Disliked Users
-* In einem Gesprächsraum mit einem Gesprächspartner ein (bestimmtes) Thema aussuchen und an der/einer Mission teilnehmen.
+* Profil erstellen - username, password, alter, Liste mit 10 Interessen (wählbar von einer anderen Liste)
+* Ein Profil hat Liste mit Liked Users und Liste mit Disliked Users, was für das Profil versteckt bleibt.
+* In einem Gesprächsraum mit einem Gesprächspartner ein (bestimmtes) Thema aussuchen und an einer Mission teilnehmen.
 * Funktionalität eines Gesprächsraums:
   * Mission stellen - Thema mit 3 Wörtern 
   * Voice Call ermöglichen - zwischen 2 Nutzer (Fellows)
@@ -13,6 +13,7 @@
   * **DisLike-Button:** der Person wird nie mehr mit dem selben Benutzer in einem Gespräch teilnehmen.
 
 ### Identifikation von Klassen:
+* Interests List
 * Sprecher 1(User1), 
 * Gesprächspartner(Speakfellow), 
 * Gesprächsraum(Room), 
