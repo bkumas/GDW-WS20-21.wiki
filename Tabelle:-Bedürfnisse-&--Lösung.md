@@ -1,1 +1,1 @@
-![foto]( GDW-WS20-21/photos/Beduerfnisse-Tabelle.png)
+![foto]( https://github.com/bkumas/GDW-WS20-21/blob/main/photos/Beduerfnisse-Tabelle.png)
