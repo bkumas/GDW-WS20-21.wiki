@@ -2,14 +2,14 @@
 * Profil erstellen - username, password, alter, Liste mit interessen
 * In einem Gesprächsraum mit einem Gesprächspartner ein (bestimmtes) Thema aussuchen und an der/einer Mission teilnehmen.
 * Funktionalität eines Gesprächsraums:
-* * Mission stellen - Thema mit 3 Wörtern 
-* * Voice Call ermöglichen - zwischen 2 Nutzer (Fellows)
-* * Aufgabenerledigung bewerten - bestanden, durchgefallen oder beste Lösung haben 
-* * Nützliche Tools bereitstellen - Duden, Übersetzer
-* * Ein Gespräch dauert 15 Minuten
-* * _Panik-Button: _Wenn man sich beim Gespräch unwohl fühlt, kann ein Button drücken und Grund nennen, warum er früher das Gespräch verlassen will. Für Leute, die nicht mitmachen oder die andere Person belästigen oder unwohl machen.
-* * _Like-Button: _Am Ende des Gesprächs müssen sich die 2 Nutzer gegenseitig bewerten und wenn eine Like gegeben wird, ist dieser Person wahrscheinlicher zu dem ersten geordnet zu werden.
-* * _DisLike-Button: _der Person wird nie mehr mit dem selben Benutzer in einem Gespräch teilnehmen.
+  * Mission stellen - Thema mit 3 Wörtern 
+  * Voice Call ermöglichen - zwischen 2 Nutzer (Fellows)
+  * Aufgabenerledigung bewerten - bestanden, durchgefallen oder beste Lösung haben 
+  * Nützliche Tools bereitstellen - Duden, Übersetzer
+  * Ein Gespräch dauert 15 Minuten
+  * _Panik-Button: _ Wenn man sich beim Gespräch unwohl fühlt, kann ein Button drücken und Grund nennen, warum er früher das Gespräch verlassen will. Für Leute, die nicht mitmachen oder die andere Person belästigen oder unwohl machen.
+  * _Like-Button: _ Am Ende des Gesprächs müssen sich die 2 Nutzer gegenseitig bewerten und wenn eine Like gegeben wird, ist dieser Person wahrscheinlicher zu dem ersten geordnet zu werden.
+  * _DisLike-Button: _ der Person wird nie mehr mit dem selben Benutzer in einem Gespräch teilnehmen.
 
 
 
