@@ -9,3 +9,11 @@
 
 
 ![foto]( https://github.com/bkumas/GDW-WS20-21/blob/main/photos/Beduerfnisse-Tabelle.png)
+
+***
+
+## Zusammenfassend löst unser System 4 Grundprobleme: 
+1. Menschen mit einem gemeinsamen Ziel zusammenbringen.
+2. Hilfe bei einem Lernprozess (während des Gesprächs) leisten. (Übersetzer)
+3. Themen zum Sprechen finden und eine/n Mission/Auftrag bekommen.
+4. Bewertung/Feedback erhalten
