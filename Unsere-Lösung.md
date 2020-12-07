@@ -11,6 +11,13 @@
   * **Like-Button:** Am Ende des Gesprächs müssen sich die 2 Nutzer gegenseitig bewerten und wenn eine Like gegeben wird, ist dieser Person wahrscheinlicher zu dem ersten geordnet zu werden.
   * **DisLike-Button:** der Person wird nie mehr mit dem selben Benutzer in einem Gespräch teilnehmen.
 
+### Identifikation von Klassen:
+* Sprecher 1(User1), 
+* Sprecher 2(User2)/Gesprächspartner(Speakfellow), 
+* Gesprächsraum(Room), 
+* Mission(Mission): 
+  * Themen(Topic) und 
+  * Wörter(words).
 
 
 ***
