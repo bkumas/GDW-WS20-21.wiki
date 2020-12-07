@@ -1,0 +1,1 @@
+“Leute, die Englisch sprechen lernen wollen, und in einem bestimmten Niveau sind, sich treffen und zusammen üben können”
