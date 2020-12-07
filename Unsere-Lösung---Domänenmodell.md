@@ -23,4 +23,4 @@
 
 ### Domänenmodell
 
-![](https://github.com/bkumas/GDW-WS20-21/blob/main/photos/Donmaenenmodell.png)
+![](https://github.com/bkumas/GDW-WS20-21/blob/main/photos/Donmaenenmodell-1.png)
