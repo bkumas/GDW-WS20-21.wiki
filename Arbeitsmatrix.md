@@ -39,6 +39,7 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Ressourcendefinition
 * Definition der Ressourcen
 * REST Prinzipien (Constraints)
+* Bedeutung der http Statuscodes
 
 **8. Web Services**
 * Die API's
