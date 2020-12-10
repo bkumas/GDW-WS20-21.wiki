@@ -1,33 +1,36 @@
 ----
 **1. Problemszenario**
-Problemszenario
-Problemidee
+* Problemszenario
+* Problemidee
 
 **2. Tabelle: Bedürfnisse & Lösung**
-Nutzen für Stakeholder
-Zusammenfassend löst unser System 4 Grundprobleme
+* Nutzen für Stakeholder
+* Zusammenfassend löst unser System 4 Grundprobleme
 
 **3. Unsere Lösung & Domänenmodell**
-Was das System bietet
-Identifikation von Klassen
-Domänenmodell
+* Was das System bietet
+* Identifikation von Klassen
+* Domänenmodell
 
 **4. Ideen Alternativen**
-Was das System noch bieten kann (Alternativen)
+* Was das System noch bieten kann (Alternativen)
 
 **5. Anwendungslogik**
-Wie funktioniert das System?
-Diagramme
-Algorithmen
+* Wie funktioniert das System?
+* Diagramme
+1. 
+2. 
+3. 
+* Algorithmen
 
 **6. Datenstrukturen**
-JSON - Dateien
+* JSON - Dateien
 
 **7. Ressourcendefinition**
 
 **8. Web Services**
-Die API's
-Alternativen
+* Die API's
+* Alternativen
 
 **9. Proof of Concept**
 
