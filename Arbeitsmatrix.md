@@ -32,12 +32,13 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 
 **6. Datenstrukturen**
 * JSON - Dateien
+* Schemasprache
 
 **7. Ressourcendefinition**
+* Ressourcen und Topics
 * Ressourcendefinition
 * Definition der Ressourcen
 * REST Prinzipien (Constraints)
-* Schemasprache
 
 **8. Web Services**
 * Die API's
