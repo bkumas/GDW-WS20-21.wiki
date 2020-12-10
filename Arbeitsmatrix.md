@@ -1,4 +1,4 @@
-Beteiligte Personen: Achelia Selim (A) Beyza Kumas (B) Esra Sancak (E)
+Beteiligte Personen: Achelia Selim **(A)** Beyza Kumas **(B)** Esra Sancak **(E)**
 
 Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durchgeführten Aktivitäten in der Reihenfolge
 **[A: x% , B: y% , E: %z]** aufgeführt.
