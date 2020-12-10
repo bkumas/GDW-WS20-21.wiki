@@ -18,17 +18,19 @@
 **5. Anwendungslogik**
 * Wie funktioniert das System?
 * Diagramme
-1. 
-2. 
 * Graphisches Design 
 * Sign In
-* Room
+* Zustände von "Room"
 * Algorithmen
 
 **6. Datenstrukturen**
 * JSON - Dateien
 
 **7. Ressourcendefinition**
+* Ressourcendefinition
+* Definition der Ressourcen
+* REST Prinzipien (Constraints)
+* Schemasprache
 
 **8. Web Services**
 * Die API's
