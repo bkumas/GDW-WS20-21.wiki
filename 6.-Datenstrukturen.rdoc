@@ -1,0 +1,300 @@
+==  JSON - Dateien
+
+* users.json
+
+[
+  {
+    "id": "1",
+    "username": "Beyza",
+    "age": "19",
+    "status": "online",
+    "interests": [
+      "books",
+      "Harry Poter",
+      "travelling",
+      "languages",
+      "goats"
+    ]
+  },
+  {
+    "id": "2",
+    "username": "Esra",
+    "age": "19",
+    "status": "online",
+    "interests": [
+      "books",
+      "cats",
+      "goats",
+      "Harry Poter",
+      "Mary Poppins"
+    ]
+  }
+]
+* rooms.json
+
+[
+  {
+    "id": "4",
+    "userId": "3",
+    "missionId": "4",
+    "links": [
+      {
+        "rel": "result",
+        "href": "/results/4"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "userId": "3",
+    "missionId": "4",
+    "links": [
+      {
+        "rel": "result",
+        "href": "/results/"
+      }
+    ]
+  }
+]
+
+* mission.json
+
+[
+  {
+    "id": "3",
+    "topic": "palestine",
+    "words": [
+      "israel",
+      "iraq",
+      "arabic",
+      "immigration",
+      "israel"
+    ],
+    "user1": {
+      "id": "3",
+      "username": "Achelia",
+      "age": "20",
+      "status": "online",
+      "interests": [
+        "football",
+        "goats",
+        "dogs",
+        "cats",
+        "drinks"
+      ]
+    },
+    "user2": {
+      "id": "4",
+      "username": "Test",
+      "age": "20",
+      "status": "online",
+      "interests": [
+        "travelling",
+        "goats",
+        "dogs",
+        "books",
+        "drinks"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "topic": "humans",
+    "words": [
+      "rats",
+      "enzyme",
+      "aliens",
+      "planet",
+      "symptoms"
+    ],
+    "user1": {
+      "id": "4",
+      "username": "Test",
+      "age": "20",
+      "status": "online",
+      "interests": [
+        "travelling",
+        "goats",
+        "dogs",
+        "books",
+        "drinks"
+      ]
+    },
+    "user2": {
+      "id": "3",
+      "username": "Achelia",
+      "age": "20",
+      "status": "online",
+      "interests": [
+        "football",
+        "goats",
+        "dogs",
+        "cats",
+        "drinks"
+      ]
+    }
+  }
+]
+
+* results.json
+
+[
+  {
+    "id": 2,
+    "userID": "3",
+    "missionID": "3",
+    "words_req": [
+      "israel",
+      "israel"
+    ],
+    "words_bonus": [],
+    "motivation_words": [
+      "plo",
+      "zionist",
+      "arafat",
+      "aliyah",
+      "jaffa",
+      "mandate",
+      "zionism",
+      "kibbutz",
+      "haifa",
+      "gaza",
+      "arabs",
+      "olives",
+      "liberation",
+      "arab",
+      "jerusalem",
+      "syria",
+      "exploration",
+      "mesopotamia",
+      "lebanon",
+      "damascus",
+      "sinai",
+      "tel",
+      "hamas",
+      "partition",
+      "jewish",
+      "israeli",
+      "adobe",
+      "beirut",
+      "jordan",
+      "jews",
+      "egypt",
+      "mandatory",
+      "yemen",
+      "ottoman",
+      "riots",
+      "hebrew",
+      "refugees",
+      "solidarity",
+      "tunisia",
+      "revolt",
+      "refugee",
+      "cyprus",
+      "survey",
+      "arabia",
+      "libya",
+      "observer",
+      "cairo",
+      "syrian",
+      "abu",
+      "authorities",
+      "sudan",
+      "declaration",
+      "rabbi",
+      "muslim",
+      "egyptian",
+      "saudi",
+      "organization",
+      "ibn",
+      "british",
+      "nations",
+      "diplomatic",
+      "conducted",
+      "turkey",
+      "moderate",
+      "brigade",
+      "inhabitants",
+      "described",
+      "territories",
+      "resolution",
+      "increasing",
+      "establishment",
+      "islamic",
+      "immigrants",
+      "mediterranean"
+    ]
+  },
+  {
+    "id": 3,
+    "userID": "3",
+    "missionID": "4",
+    "words_req": [],
+    "words_bonus": [],
+    "motivation_words": [
+      "gene",
+      "apes",
+      "primates",
+      "homo",
+      "chromosome",
+      "subunit",
+      "elves",
+      "interact",
+      "rodents",
+      "protein",
+      "animals",
+      "monkeys",
+      "mice",
+      "mammals",
+      "carefully",
+      "receptor",
+      "infected",
+      "pigs",
+      "handled",
+      "genes",
+      "creatures",
+      "organisms",
+      "transcription",
+      "amino",
+      "proteins",
+      "extinction",
+      "virus",
+      "cats",
+      "varies",
+      "dogs",
+      "receptors",
+      "evolutionary",
+      "possess",
+      "infection",
+      "human",
+      "ago",
+      "humanity",
+      "evolved",
+      "genetic",
+      "alien",
+      "livestock",
+      "shell",
+      "gods",
+      "animal",
+      "ones",
+      "diseases",
+      "dna",
+      "earth",
+      "brain",
+      "shown",
+      "skin",
+      "abilities",
+      "acid",
+      "disease",
+      "evolution",
+      "muscle",
+      "species",
+      "eat",
+      "exposure",
+      "birds",
+      "cells",
+      "biological",
+      "machines"
+    ]
+  }
+]
