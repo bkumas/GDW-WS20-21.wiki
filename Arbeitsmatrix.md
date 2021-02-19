@@ -37,7 +37,7 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 **7. Ressourcendefinition**
 * Ressourcen und Topics **[A: 0% , B: 100% , E: 0%]**
 * Ressourcendefinition **[A: 100% , B: 0% , E: 0%]**
-* Definition der Ressourcen **[A: 0% , B: 100% , E: 0%]**
+* Definition der Ressourcen **[A: 50% , B: 50% , E: 0%]**
 * REST Prinzipien (Constraints) **[A: 0% , B: 0% , E: 100%]**
 * Bedeutung der http Statuscodes **[A: 0% , B: 0% , E: 100%]**
 
