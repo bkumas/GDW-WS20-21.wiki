@@ -16,15 +16,16 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 
 **3. Unsere Lösung & Domänenmodell**
 * Was das System bietet **[A: 33% , B: 33% , E: 33%]**
+* Identifikation von Klassen **[A: 50% , B: 0% , E: 50%]**
 * Domänenmodell **[A: 50% , B: 0% , E: 50%]**
 
 **4. Ideen Alternativen**
 * Was das System noch bieten kann (Alternativen) **[A: 33% , B: 33% , E: 33%]**
+* Graphisches Design **[A: 33% , B: 33% , E: 33%]**
 
 **5. Anwendungslogik**
 * Wie funktioniert das System? **[A: 100% , B: 0% , E: 0%]**
 * Diagramme **[A: 100% , B: 0% , E: 0%]**
-* Graphisches Design **[A: 33% , B: 33% , E: 33%]**
 * Sign In **[A: 100% , B: 0% , E: 0%]**
 * Zustände von "Room" **[A: 100% , B: 0% , E: 0%]**
 * Algorithmen **[A: 100% , B: 0% , E: 0%]**
