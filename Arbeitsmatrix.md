@@ -59,5 +59,7 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Kritische Analyse **[A: 33% , B: 33% , E: 33%]**
 * Take Aways **[A: 33% , B: 33% , E: 33%]**
 
-**9.3. Präsentation**(?)
+**9.3. Präsentation**
+* Planung **[A: 33% , B: 33% , E: 33%]**
+* Bearbeitung **[A: 100% , B: 0% , E: 0%]**
 
