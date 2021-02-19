@@ -17,7 +17,7 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 **3. Unsere Lösung & Domänenmodell**
 * Was das System bietet **[A: 33% , B: 33% , E: 33%]**
 * Identifikation von Klassen **[A: 50% , B: 0% , E: 50%]**
-* Domänenmodell **[A: 50% , B: 0% , E: 50%]**
+* Domänenmodell **[A: 0% , B: 0% , E: 100%]**
 
 **4. Ideen Alternativen**
 * Was das System noch bieten kann (Alternativen) **[A: 33% , B: 33% , E: 33%]**
