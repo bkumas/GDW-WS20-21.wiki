@@ -49,15 +49,15 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Code **[A: 100% , B: 0% , E: 0%]**
 
 **9.1. Anwendungsfall**
-* Fotos **[A: x% , B: y% , E: %z]**
-* Texte **[A: x% , B: y% , E: %z]**
+* Fotos **[A: 50% , B: 50% , E: 0%]**
+* Texte **[A: 100% , B: 0% , E: 0%]**
 
 **9.2. Projektplanung**
-* Projektplan **[A: x% , B: y% , E: %z]**
-* Teamaufteilung **[A: x% , B: y% , E: %z]**
-* Probleme **[A: x% , B: y% , E: %z]**
-* Kritische Analyse **[A: x% , B: y% , E: %z]**
-* Take Aways **[A: x% , B: y% , E: %z]**
+* Projektplan **[A: 33% , B: 33% , E: 33%]**
+* Teamaufteilung **[A: 33% , B: 33% , E: 33%]**
+* Probleme **[A: 33% , B: 33% , E: 33%]**
+* Kritische Analyse **[A: 33% , B: 33% , E: 33%]**
+* Take Aways **[A: 33% , B: 33% , E: 33%]**
 
 **9.3. Präsentation**(?)
 
