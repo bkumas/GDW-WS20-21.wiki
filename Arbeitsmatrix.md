@@ -48,3 +48,8 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Tabelle **[A: 100% , B: 0% , E: 0%]**
 * Code **[A: 100% , B: 0% , E: 0%]**
 
+**9.1. Anwendungsfall**
+* 
+* 
+
+
