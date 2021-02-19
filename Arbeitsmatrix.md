@@ -24,7 +24,7 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Graphisches Design **[A: 33% , B: 33% , E: 33%]**
 
 **5. Anwendungslogik**
-* Wie funktioniert das System? **[A: 100% , B: 0% , E: 0%]**
+* Wie funktioniert das System? **[A: 50% , B: 50% , E: 0%]**
 * Diagramme **[A: 100% , B: 0% , E: 0%]**
 * Sign In **[A: 100% , B: 0% , E: 0%]**
 * Zustände von "Room" **[A: 100% , B: 0% , E: 0%]**
