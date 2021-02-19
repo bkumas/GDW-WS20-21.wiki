@@ -1,4 +1,4 @@
-# Speakfellow - Projektarbeit für Grundlagen des Web in TH Köln (WS 20-21)
+# Speakfellow - Projektarbeit für Grundlagen des Web an der TH Köln (WS 20-21)
 ## Repository für GDW im WS 2020/21 von Beyza Kumas, Achelia Selim und Esra Sancak.
 
 ### SpeakFellow - RESTful Web Service
