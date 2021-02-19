@@ -29,7 +29,7 @@ Main Resources: Users, Missions, Rooms, Results
 ### Link für Postman Team
 URL: https://identity.getpostman.com/login?cta=join-team&invite_code=d8c5e89cbdc3d96ea02b3bdeeef161ee&ws=0b607633-a0ba-45fd-8860-699d40dadf26&continue=https%3A%2F%2Fapp.getpostman.com%2Fweb-invite-accept%3Finvite_code%3Dd8c5e89cbdc3d96ea02b3bdeeef161ee%26ws%3D0b607633-a0ba-45fd-8860-699d40dadf26
 
-Hier sind unsere Requests definiert. Sie können sie zum Testen verwenden
+Hier sind unsere Requests definiert. Sie können sie zum Testen verwenden!
 
 ## How to
 ### 1. Users
@@ -43,13 +43,20 @@ Hier sind unsere Requests definiert. Sie können sie zum Testen verwenden
 * DELETE - DELETE the Mission giving https://speakfellow.herokuapp.com/missions/1 (id of the mission at the end)
 ### 3. Rooms
 * POST - POST - Create a Room with POST and JSON Body for the request with "userID", "missionID". Use POST with https://speakfellow.herokuapp.com/rooms
+
 **Pay attention that a User cannot be joined in a Room with the Mission, if this mission is not created for him, means his ID is not in the mission itself.**
+
 * GET - GET information about all rooms with get https://speakfellow.herokuapp.com/rooms or GET information about a specific rooms like this https://speakfellow.herokuapp.com/rooms/1 (change the id at the end for different room with different room ids).
+
 **Pay attention: GET for a specific room also means that the user is entering the room and a result ID is automatically assigned in the response body, but also documented in Results resource.**
+
 * DELETE - DELETE the Room giving https://speakfellow.herokuapp.com/rooms/1 (id of the room at the end)
 ### 4. Results
 * POST - POST - Update a Result with POST and JSON Body for the request with "id" and "words_input" as an array with separate String words. "words_input" should be the result from the Voice Recognition on the client side and the POST evaluates the input, depending on the mission. Use POST with https://speakfellow.herokuapp.com/results.
+
 **Pay attention that a Result is not created here, but updated.**
+
 **IMPORTANT NOTE: In index_local.js version, where the Voice Recognition is implemented but is not functioning on a deployed code, "words_input" are passed to the Result while GETting a Room and you don't have to give the words in the Request, only the ID of the result.**
+
 * GET - GET information about all results with get https://speakfellow.herokuapp.com/results or GET information about a specific result like this https://speakfellow.herokuapp.com/results/1 (change the id at the end for different result with different result ids).
 * DELETE - DELETE the Result giving https://speakfellow.herokuapp.com/results/1 (id of the result at the end)
