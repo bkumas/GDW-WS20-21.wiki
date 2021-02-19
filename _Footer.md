@@ -9,7 +9,7 @@ Web Service, written in Node.js for finding a second level of common interests b
 Voice Recognition is not implemented in the deployed version, but another version with that implementation exists in index_local.js file and can be run on your computer. The difference exist in Post function for results.
 
 ### index.js
-* POST 'results/' + JSON-Body { "id" : "??", "words_input" : [ "??", "??", "??"....]}
+* POST 'results/' + JSON-Body {"id" : "??", "words_input" : ["??", "??", "??"....]}
 
 ### index_local.js
 * Voice recognition starts when you enter the room GET '/rooms/:id' and ends after 10 seconds. You can change that when you change the time variable at the beginning of the code.
@@ -24,7 +24,7 @@ URL: https://speakfellow.herokuapp.com/
 
 * uses JSON files for request and response data types
 
-Main Resources: Users , Missions , Rooms , Results
+Main Resources: Users, Missions, Rooms, Results
 
 ### Link für Postman Team
 URL: https://identity.getpostman.com/login?cta=join-team&invite_code=d8c5e89cbdc3d96ea02b3bdeeef161ee&ws=0b607633-a0ba-45fd-8860-699d40dadf26&continue=https%3A%2F%2Fapp.getpostman.com%2Fweb-invite-accept%3Finvite_code%3Dd8c5e89cbdc3d96ea02b3bdeeef161ee%26ws%3D0b607633-a0ba-45fd-8860-699d40dadf26
