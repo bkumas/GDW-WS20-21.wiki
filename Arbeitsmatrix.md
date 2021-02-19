@@ -60,6 +60,6 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 * Take Aways **[A: 33% , B: 33% , E: 33%]**
 
 **9.3. Präsentation**
-* Planung **[A: 33% , B: 33% , E: 33%]**
+* Planung und Erstellung **[A: 33% , B: 33% , E: 33%]**
 
 
