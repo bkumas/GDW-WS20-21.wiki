@@ -32,7 +32,6 @@ Im Folgenden werden die Arbeitsanteile der drei beteiligten Personen an den durc
 
 **6. Datenstrukturen**
 * JSON - Dateien **[A: 100% , B: 0% , E: 0%]**
-* Schemasprache **[A: 0% , B: 0% , E: 100%]**
 
 **7. Ressourcendefinition**
 * Ressourcen und Topics **[A: 0% , B: 100% , E: 0%]**
